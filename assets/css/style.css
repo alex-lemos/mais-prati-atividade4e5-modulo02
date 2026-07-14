@@ -1,0 +1,189 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo da página */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+    font-size: 15px;
+    /* texto base */
+}
+
+/* Cabeçalho */
+header.cabecalho {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #004aad;
+    color: white;
+    padding: 10px 20px;
+}
+
+header .logo {
+    max-width: 50px;
+    border-radius: 5px;
+}
+
+header .titulo {
+    flex: 1;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+header button {
+    background-color: #ff6600;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+    font-size: 13px;
+}
+
+header button:hover {
+    background-color: #e65c00;
+}
+
+/* Container principal + aside */
+.principal-aside {
+    max-width: 1100px;
+    /* controla largura máxima */
+    margin: 0 auto;
+    /* centraliza o container */
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    /* padrão em telas pequenas */
+    gap: 20px;
+
+}
+
+/* Conteúdo principal */
+main.principal {
+    flex: 2;
+    max-width: 650px;
+}
+
+main h1 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #004aad;
+}
+
+main h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #004aad;
+}
+
+main h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+main ul {
+    margin: 10px 0 20px 20px;
+}
+
+/* Aside (Sobre e Contato) */
+#sobre {
+    display: none;    /* escondido inicialmente */
+    flex: 1;
+    background-color: #fff;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+#sobre h2 {
+    margin-bottom: 10px;
+    font-size: 18px;
+    color: #004aad;
+}
+
+/* Formulário */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form label {
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+form input,
+form textarea,
+form button {
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+form textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+form button {
+    margin-top: 15px;
+    background-color: #004aad;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    font-size: 14px;
+}
+
+form button:hover {
+    background-color: #003580;
+}
+
+#aviso-cep {
+    font-size: 12px;
+    color: red;
+}
+
+#mensagem-sucesso {
+    font-size: 12px;
+    text-align: center;
+    margin-top: 5px;
+}
+
+/* Rodapé */
+footer.rodape {
+    background-color: #004aad;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+/* Responsividade */
+@media (min-width: 768px) {
+    .principal-aside {
+        flex-direction: row;
+        /* lado a lado */
+        justify-content: center;
+        /* centraliza os dois blocos */
+        align-items: flex-start;
+    }
+
+    main.principal {
+        margin-right: 20px;
+    }
+}

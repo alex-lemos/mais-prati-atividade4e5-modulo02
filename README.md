@@ -32,7 +32,7 @@
 
 ### Estrutura do Projeto
 - index.html    -> Página principal
-- assets/css    -> Estilos (main.css, header.css, form.css, etc.)
+- assets/css/   -> Estilos (main.css, header.css, form.css, etc.)
 - assets/js/    -> Scripts (main.js, cta.js, form.js, api.js)
 - assets/img/   -> Imagens (logo, ícones, etc.)
 - README.md     -> Documentação do projeto

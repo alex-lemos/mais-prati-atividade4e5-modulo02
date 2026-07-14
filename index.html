@@ -1,11 +1,107 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Atividade 4 e 5 - Landing Page</title>
+    <title>Landing Page - Atividade 4 e 5</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
 </head>
+
 <body>
-    
+    <!-- Cabeçalho -->
+    <header class="cabecalho">
+        <img class="logo" src="./assets/img/logo.png" alt="Logo Mais Prati">
+        <h1 class="titulo">Mais PraTi - Curso Dev. Full Stack</h1>
+        <button id="btn-saibaMais">Saiba Mais</button>
+    </header>
+
+    <div class="principal-aside">
+        <!-- Corpo do site -->
+        <main class="principal">
+            <h1> Modulo 02 - Atividade 4 e 5 - Construção de Site Simples com HTML, CSS e JS</h1>
+
+            <h2>OBJETIVO: Desenvolver um site simples utilizando HTML, CSS e JavaScript.</h2>
+
+            <h3>CONTEÚDO MÍNIMO DA LANDING PAGE:</h3>
+            <ul>
+                <li>Configure um repositório Git para o projeto.</li>
+                <li>Crie duas branches: uma principal (main) e outra de desenvolvimento (develop).</li>
+                <li>Um cabeçalho com o nome do projeto.</li>
+                <li>Uma breve descrição ou slogan.</li>
+                <li>Um botão de chamada para ação como "Saiba Mais" ou "Inscreva-se".</li>
+                <li>Uma área de sobre/contato com um formulário simples (nome, email e mensagem).</li>
+                <li>Ação de botão de chamada para ação (exibir mensagem de agradecimento ou redirecionar).</li>
+                <li>Consumo de API como ViaCep.</li>
+                <li>Escolha uma paleta de cores harmoniosa e fontes apropriadas.</li>
+            </ul>
+
+            <h3>SUGESTÕES:</h3>
+            <ul>
+                <li>Portfólio pessoal.</li>
+                <li>Página de evento ou conferência.</li>
+                <li>Página de produto.</li>
+                <li>Página de serviço profissional (consultoria, freelancing, etc.).</li>
+                <li>Página de inscrição para um curso ou webinar.</li>
+            </ul>
+
+            <h3>EXTRAS (OPCIONAIS):</h3>
+            <ul>
+                <li>Utilize serviços gratuitos como GitHub Pages, Netlify ou Vercel para hospedar a landing page.</li>
+            </ul>
+
+            <h2>RESOLUÇÃO: Para essa ativida desenvovi uma landing page usando a própria atividade como tema do site.
+            </h2>
+
+            <h3>Estrutura do Projeto</h3>
+            <ul>
+                <li>index.html -> Página principal</li>
+                <li>assets/css/ -> Estilos (main.css, header.css, form.css, etc.)</li>
+                <li>assets/js/ -> Scripts (main.js, cta.js, form.js, api.js)</li>
+                <li>assets/img/ -> Imagens (logo, ícones, etc.)</li>
+                <li>README.md -> Documentação do projeto</li>
+            </ul>
+        </main>
+
+        <!-- Menu lateral, abrir ao clicar no saiba mais -->
+        <aside id="sobre">
+            <h2>Sobre</h2>
+            <p>Esta landing page foi desenvolvida como parte das atividades do curso Full Stack da Mais PraTi</p>
+
+            <h2>Contato</h2>
+            <form id="form-contato">
+                <label for="name">Nome:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Mensagem:</label>
+                <textarea id="message" name="message" required></textarea>
+
+                <label for="cep">CEP:</label>
+                <input type="text" id="cep" name="cep" required>
+                <p id="aviso-cep"></p>
+
+                <label for="estado">Estado:</label>
+                <input type="text" id="estado" name="estado" required>
+
+                <label for="cidade">Cidade:</label>
+                <input type="text" id="cidade" name="cidade" required>
+
+                <button type="submit">Enviar</button>
+                <p id="mensagem-sucesso"></p>
+            </form>
+        </aside>
+    </div>
+
+    <!-- Rodapé -->
+    <footer class="rodape">
+        <p>&copy; 2026 - Desenvolvido por Alex</p>
+    </footer>
+
+    <script src="./assets/js/btn-saiba-mais.js"></script>
+    <script type="module" src="./assets/js/form-contato.js"></script>
 </body>
+
 </html>
